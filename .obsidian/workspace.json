@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "permanent/aim for frequent feedback.md",
+                "file": "permanent/Feynman Technique.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "aim for frequent feedback"
+              "title": "Feynman Technique"
             }
           }
         ],
@@ -108,8 +108,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -129,13 +128,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "permanent/aim for frequent feedback.md",
+                "file": "permanent/Feynman Technique.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of aim for frequent feedback"
+              "title": "Outline of Feynman Technique"
             }
           }
         ]
@@ -150,7 +149,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "permanent/aim for frequent feedback.md",
+                "file": "permanent/Feynman Technique.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -160,7 +159,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for aim for frequent feedback"
+              "title": "Backlinks for Feynman Technique"
             }
           },
           {
@@ -169,12 +168,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "permanent/aim for frequent feedback.md",
+                "file": "permanent/Feynman Technique.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from aim for frequent feedback"
+              "title": "Outgoing links from Feynman Technique"
             }
           },
           {
@@ -205,8 +204,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "b8409655fda58595",
+  "active": "bd9644bcb5c6b2ed",
   "lastOpenFiles": [
+    "permanent/experimentation is a path to mastery.md",
+    "permanent/metalearning 10% rule.md",
+    "permanent/recognize when you are procrastinating.md",
+    "permanent/aim for frequent feedback.md",
     "permanent/axes of experimentation.md",
     "literature/2024/AWS re-Invent 2018 - Amazon DynamoDB Deep Dive - Advanced Design Patterns for DynamoDB (DAT401).md",
     "literature/2023/A Contrarian View of Software Architecture - Jeremy Miller - NDC Oslo 2023.md",
@@ -218,7 +221,6 @@
     "permanent/ability to learn hard things.md",
     "permanent/methods of experimentation.md",
     "permanent/experimentation is a practical extension of the growth mindset.md",
-    "permanent/experimentation is a path to mastery.md",
     "permanent/relentlessly experiment.md",
     "permanent/learning by example is effective.md",
     "permanent/Feynman Technique.md",
@@ -226,14 +228,11 @@
     "permanent/sketch a bike.md",
     "permanent/struggle matters in learning.md",
     "permanent/deeper mental models allow for more effective reasoning.md",
-    "permanent/aim for frequent feedback.md",
     "permanent/vary learning feedback.md",
     "permanent/direct learning is not enough by itself.md",
     "permanent/desirable difficulty.md",
     "permanent/many students prefer passive recall to active recall.md",
     "permanent/designing drills for learning.md",
-    "permanent/drill on your rate-determining step.md",
-    "permanent/tactics for direct learning.md",
     "literature/2023"
   ]
 }
