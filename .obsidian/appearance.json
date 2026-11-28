@@ -4,5 +4,6 @@
   "interfaceFontFamily": "Avenir LT Std,Corbel",
   "textFontFamily": "Avenir LT Std,Corbel",
   "theme": "obsidian",
-  "baseFontSize": 19
+  "baseFontSize": 19,
+  "showRibbon": true
 }
